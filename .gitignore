@@ -1,0 +1,21 @@
+# 의존성
+node_modules/
+__pycache__/
+*.pyc
+.env
+
+# 산출물 (원하면 커밋 가능)
+# output/drafts/
+# output/illustrations/
+# output/final/
+
+# OS 파일
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# 로그
+*.log

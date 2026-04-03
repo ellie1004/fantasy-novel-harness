@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#1a1a3e"/>
+      <stop offset="100%" style="stop-color:#0d0d2b"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="60%" r="40%">
+      <stop offset="0%" style="stop-color:#4a90d9;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#1a1a3e;stop-opacity:0"/>
+    </radialGradient>
+    <filter id="sparkle">
+      <feGaussianBlur stdDeviation="1.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <radialGradient id="fireGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#ff6b35;stop-opacity:0.6"/>
+      <stop offset="100%" style="stop-color:#ff6b35;stop-opacity:0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="400" height="400" fill="url(#bg)" rx="20"/>
+  <rect width="400" height="400" fill="url(#glow)"/>
+
+  <!-- Stars -->
+  <circle cx="50" cy="40" r="1.5" fill="#fff" opacity="0.8" filter="url(#sparkle)"/>
+  <circle cx="120" cy="70" r="1" fill="#fff" opacity="0.6"/>
+  <circle cx="320" cy="50" r="1.5" fill="#fff" opacity="0.7" filter="url(#sparkle)"/>
+  <circle cx="350" cy="100" r="1" fill="#fff" opacity="0.5"/>
+  <circle cx="80" cy="120" r="1" fill="#fff" opacity="0.6"/>
+  <circle cx="280" cy="30" r="1.2" fill="#fff" opacity="0.7"/>
+  <circle cx="180" cy="45" r="1" fill="#fff" opacity="0.5"/>
+
+  <!-- Tail -->
+  <path d="M120,300 Q80,320 60,290 Q40,260 70,250 Q90,245 110,270" fill="#2d8f6f" stroke="#1a6b4a" stroke-width="1.5"/>
+  <path d="M60,290 L40,275 L55,285" fill="#45c99b"/>
+
+  <!-- Body -->
+  <ellipse cx="200" cy="290" rx="85" ry="60" fill="#2d8f6f"/>
+  <ellipse cx="200" cy="300" rx="55" ry="40" fill="#8fdfb4"/>
+  <path d="M170,290 Q200,285 230,290" fill="none" stroke="#6bc99a" stroke-width="1" opacity="0.6"/>
+  <path d="M175,300 Q200,295 225,300" fill="none" stroke="#6bc99a" stroke-width="1" opacity="0.6"/>
+  <path d="M180,310 Q200,305 220,310" fill="none" stroke="#6bc99a" stroke-width="1" opacity="0.6"/>
+
+  <!-- Arms -->
+  <path d="M140,280 Q120,310 130,330 Q135,335 145,325 Q150,310 155,290" fill="#2d8f6f" stroke="#1a6b4a" stroke-width="1"/>
+  <circle cx="133" cy="330" r="5" fill="#2d8f6f"/>
+  <path d="M260,280 Q280,310 270,330 Q265,335 255,325 Q250,310 245,290" fill="#2d8f6f" stroke="#1a6b4a" stroke-width="1"/>
+  <circle cx="267" cy="330" r="5" fill="#2d8f6f"/>
+
+  <!-- Feet -->
+  <ellipse cx="165" cy="345" rx="20" ry="10" fill="#2d8f6f"/>
+  <ellipse cx="235" cy="345" rx="20" ry="10" fill="#2d8f6f"/>
+  <circle cx="150" cy="343" r="4" fill="#1a6b4a"/>
+  <circle cx="160" cy="340" r="4" fill="#1a6b4a"/>
+  <circle cx="170" cy="340" r="4" fill="#1a6b4a"/>
+  <circle cx="222" cy="340" r="4" fill="#1a6b4a"/>
+  <circle cx="232" cy="340" r="4" fill="#1a6b4a"/>
+  <circle cx="242" cy="343" r="4" fill="#1a6b4a"/>
+
+  <!-- Wings -->
+  <path d="M130,250 Q80,180 60,140 Q55,130 70,135 Q100,150 120,170 Q105,160 80,130 Q75,120 90,125 Q115,140 130,160 Q120,145 105,120 Q102,112 115,118 Q135,140 140,240" fill="#45c99b" stroke="#2d8f6f" stroke-width="1.5" opacity="0.9"/>
+  <path d="M270,250 Q320,180 340,140 Q345,130 330,135 Q300,150 280,170 Q295,160 320,130 Q325,120 310,125 Q285,140 270,160 Q280,145 295,120 Q298,112 285,118 Q265,140 260,240" fill="#45c99b" stroke="#2d8f6f" stroke-width="1.5" opacity="0.9"/>
+
+  <!-- Head -->
+  <ellipse cx="200" cy="215" rx="55" ry="50" fill="#2d8f6f"/>
+  <ellipse cx="200" cy="225" rx="40" ry="30" fill="#3da882"/>
+
+  <!-- Horns -->
+  <path d="M165,180 Q155,150 148,130" fill="none" stroke="#c9a645" stroke-width="5" stroke-linecap="round"/>
+  <path d="M235,180 Q245,150 252,130" fill="none" stroke="#c9a645" stroke-width="5" stroke-linecap="round"/>
+  <path d="M148,130 L145,122" fill="none" stroke="#e0c060" stroke-width="3" stroke-linecap="round"/>
+  <path d="M252,130 L255,122" fill="none" stroke="#e0c060" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Ears -->
+  <path d="M148,195 L125,175 L150,190" fill="#45c99b"/>
+  <path d="M252,195 L275,175 L250,190" fill="#45c99b"/>
+
+  <!-- Eyes -->
+  <ellipse cx="180" cy="210" rx="16" ry="18" fill="white"/>
+  <ellipse cx="220" cy="210" rx="16" ry="18" fill="white"/>
+  <ellipse cx="183" cy="212" rx="10" ry="12" fill="#1a1a3e"/>
+  <ellipse cx="223" cy="212" rx="10" ry="12" fill="#1a1a3e"/>
+  <ellipse cx="185" cy="213" rx="5" ry="6" fill="#000"/>
+  <ellipse cx="225" cy="213" rx="5" ry="6" fill="#000"/>
+  <circle cx="188" cy="207" r="4" fill="white" opacity="0.9"/>
+  <circle cx="228" cy="207" r="4" fill="white" opacity="0.9"/>
+  <circle cx="182" cy="215" r="2" fill="white" opacity="0.5"/>
+  <circle cx="222" cy="215" r="2" fill="white" opacity="0.5"/>
+
+  <!-- Blush -->
+  <ellipse cx="165" cy="228" rx="12" ry="6" fill="#ff8fab" opacity="0.4"/>
+  <ellipse cx="235" cy="228" rx="12" ry="6" fill="#ff8fab" opacity="0.4"/>
+
+  <!-- Nostrils -->
+  <circle cx="193" cy="232" r="3" fill="#1a6b4a"/>
+  <circle cx="207" cy="232" r="3" fill="#1a6b4a"/>
+
+  <!-- Smile -->
+  <path d="M185,240 Q200,252 215,240" fill="none" stroke="#1a6b4a" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Small flame -->
+  <ellipse cx="200" cy="258" rx="12" ry="8" fill="url(#fireGlow)"/>
+  <path d="M193,255 Q196,248 200,244 Q204,248 207,255" fill="#ff6b35" opacity="0.8">
+    <animate attributeName="d" values="M193,255 Q196,248 200,244 Q204,248 207,255;M194,255 Q197,246 200,242 Q203,246 206,255;M193,255 Q196,248 200,244 Q204,248 207,255" dur="0.8s" repeatCount="indefinite"/>
+  </path>
+  <path d="M196,254 Q198,249 200,246 Q202,249 204,254" fill="#ffd700" opacity="0.9">
+    <animate attributeName="d" values="M196,254 Q198,249 200,246 Q202,249 204,254;M197,254 Q199,248 200,245 Q201,248 203,254;M196,254 Q198,249 200,246 Q202,249 204,254" dur="0.6s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Sparkles -->
+  <circle cx="100" cy="200" r="2" fill="#ffd700" opacity="0.8" filter="url(#sparkle)">
+    <animate attributeName="opacity" values="0.8;0.2;0.8" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="300" cy="190" r="2" fill="#ffd700" opacity="0.6" filter="url(#sparkle)">
+    <animate attributeName="opacity" values="0.6;0.1;0.6" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="330" cy="250" r="1.5" fill="#45c99b" opacity="0.7" filter="url(#sparkle)">
+    <animate attributeName="opacity" values="0.7;0.2;0.7" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="70" cy="270" r="1.5" fill="#45c99b" opacity="0.5" filter="url(#sparkle)">
+    <animate attributeName="opacity" values="0.5;0.1;0.5" dur="3s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Title -->
+  <text x="200" y="385" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#8fdfb4" opacity="0.8">Brineclaw</text>
+</svg>

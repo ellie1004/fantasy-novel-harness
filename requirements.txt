@@ -1,0 +1,12 @@
+# Fantasy Novel Harness - Python Dependencies
+# pip install -r requirements.txt
+
+# 텍스트 분석 및 NLP
+konlpy>=0.6.0          # 한국어 형태소 분석 (감각 묘사·동사 분석)
+# 대안: 가벼운 환경에서는 kiwi 사용
+kiwipiepy>=0.18.0      # 경량 한국어 형태소 분석기
+
+# 유틸리티
+pathlib2>=2.3.7        # 파일 경로 처리
+python-dotenv>=1.0.0   # 환경변수 (.env) 로드
+pyyaml>=6.0            # YAML 설정 파일 파싱

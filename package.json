@@ -1,0 +1,37 @@
+{
+  "name": "fantasy-novel-harness",
+  "version": "1.0.0",
+  "description": "하네스 엔지니어링 기반 삽화 포함 판타지 소설 자동 집필 시스템",
+  "main": "scripts/build-novel.js",
+  "scripts": {
+    "start": "echo '📖 input/manuscript.md에 원고를 넣고 Claude Code 또는 Cursor에서 실행하세요'",
+    "test": "python3 tests/test-consistency.py && python3 tests/test-prose-quality.py && python3 tests/test-illustration-spec.py",
+    "test:consistency": "python3 tests/test-consistency.py",
+    "test:prose": "python3 tests/test-prose-quality.py",
+    "test:illustration": "python3 tests/test-illustration-spec.py",
+    "build": "node scripts/build-novel.js",
+    "validate": "bash hooks/stop-final-check.sh",
+    "clean": "rm -rf output/drafts/* output/illustrations/* output/final/*",
+    "init": "mkdir -p output/design-docs output/drafts output/illustrations output/final input"
+  },
+  "keywords": [
+    "fantasy-novel",
+    "harness-engineering",
+    "ai-writing",
+    "claude-code",
+    "cursor",
+    "illustrated-novel",
+    "creative-writing",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "docx": "^9.0.0",
+    "puppeteer": "^23.0.0"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

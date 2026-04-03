@@ -1,0 +1,35 @@
+---
+description: "판타지 소설 집필 워크플로우 규칙. 챕터 파일, 설계 문서 작업 시 자동 적용"
+globs: ["output/**/*.md", "input/**/*.md"]
+alwaysApply: false
+---
+
+# Fantasy Novel Writing Workflow Rules
+
+## 필수 준수 사항
+
+1. **10단계 순서 준수**: 원고분석 → 세계관 → 마법 → 캐릭터 → 음성DNA → 플롯 → 문체 → 집필 → 삽화 → 진단 → 리라이팅 → 베타리더 → 최종빌드
+2. **설계 문서 선행**: 챕터 집필(Step 6) 전에 Step 1~5의 모든 설계 문서가 완료되어야 한다
+3. **사용자 확인**: 각 Step 완료 후 사용자 확인을 받는다 (사용자가 "끝까지 진행해줘" 요청 시 예외)
+
+## 집필 규칙
+
+- Show, Don't Tell: 감정을 직접 서술하지 말고 행동·대화·감각으로 보여준다
+- 장면마다 최소 3가지 감각 묘사 포함 (시각, 청각, 촉각/후각/미각 중 선택)
+- 캐릭터 대사는 반드시 voice-dna.md의 음성 DNA를 적용한다
+- 삽화 배치 예정 장면은 특히 상세한 시각 묘사를 포함한다
+
+## 금지 패턴
+
+- "그는 슬펐다" 류의 직접 감정 서술
+- "As You Know, Bob" 패턴
+- 3문장 이상 연속 설명 블록 (Info-dump)
+- 동일 어미 4회 이상 연속 사용
+
+## 파일 컨벤션
+
+- 설계 문서: `output/design-docs/[문서명].md`
+- 챕터 초안: `output/drafts/chapter-[XX]-draft.md`
+- 챕터 수정본: `output/drafts/chapter-[XX]-revised.md`
+- 삽화: `output/illustrations/chapter-[XX]-scene-[XX].[ext]`
+- 최종본: `output/final/[소설제목]-final.[ext]`
